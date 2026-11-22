@@ -1,10 +1,145 @@
 {
   "cutoff": 7,
-  "timestamp": "2026-11-21T09:20:23.399Z",
+  "timestamp": "2026-11-22T09:28:21.390Z",
   "categories": {
     "news": {
-      "count": 107,
+      "count": 113,
       "items": [
+        {
+          "subject": "Product Hunt Launch: WaitFeed",
+          "body": "Tech feed inside agent wait time",
+          "timestamp": "2026-11-21T10:40:01",
+          "url": "https://www.producthunt.com/products/waitfeed-2",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Alter Contacts",
+          "body": "AI client relationship assistant that thinks and does ahead",
+          "timestamp": "2026-11-21T10:40:01",
+          "url": "https://www.producthunt.com/products/alter-contacts-ai-client-relationships",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Prompt Puncher",
+          "body": "The AI CEO Fighting Game",
+          "timestamp": "2026-11-21T10:40:01",
+          "url": "https://www.producthunt.com/products/prompt-puncher",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: gitroots",
+          "body": "Path-level GitHub access for developers and AI agents",
+          "timestamp": "2026-11-21T10:40:01",
+          "url": "https://www.producthunt.com/products/gitroots",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Stitch Loop",
+          "body": "Google’s AI agent that ships fixes and watches the metric",
+          "timestamp": "2026-11-21T10:40:01",
+          "url": "https://www.producthunt.com/products/stitch-loop",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: SuperMailbox",
+          "body": "Your email in one inbox, ready for AI",
+          "timestamp": "2026-11-21T10:40:01",
+          "url": "https://www.producthunt.com/products/supermailbox",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Glassmail",
+          "body": "A fast Mac email app with AI that never leaves your Mac",
+          "timestamp": "2026-11-21T10:40:01",
+          "url": "https://www.producthunt.com/products/glassmail",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: OpenVorld",
+          "body": "Give your AI agents a home you can see",
+          "timestamp": "2026-11-21T10:40:01",
+          "url": "https://www.producthunt.com/products/openvorld",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Publicit",
+          "body": "Omnichannel ad infrastructure for marketers and AI agents",
+          "timestamp": "2026-11-21T10:40:01",
+          "url": "https://www.producthunt.com/products/publicit",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: AI Context Flow MCP",
+          "body": "Memory you control, synced to every agent, tool and team",
+          "timestamp": "2026-11-21T10:40:01",
+          "url": "https://www.producthunt.com/products/ai-context-flow",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Together AI: Qwen3 TTS is now available on Together AI",
+          "body": "Qwen3 TTS is now available on Together AI. Keep one voice across your product, change its tone with a plain-language instruction and move it between 10 languages, with first audio in as little as 97ms.",
+          "timestamp": "2026-11-21T04:00:02",
+          "url": "https://www.together.ai/blog/qwen3-tts",
+          "extras": {
+            "data_origin": "Together AI News"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Lumyna Community Challenge",
+          "body": "A million virtual meters. A small pledge against hunger.",
+          "timestamp": "2026-11-21T04:00:02",
+          "url": "https://www.producthunt.com/products/lumyna-community-challenge",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: greatai Review",
+          "body": "Free AI + human code review for open source & nonprofits",
+          "timestamp": "2026-11-21T04:00:02",
+          "url": "https://www.producthunt.com/products/greatai-review",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: AI Gateway",
+          "body": "Manage your company's AI from one place",
+          "timestamp": "2026-11-21T04:00:02",
+          "url": "https://www.producthunt.com/products/ai-gateway-6",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Docker",
+          "body": "Built to run on trust, for the agentic era",
+          "timestamp": "2026-11-21T04:00:02",
+          "url": "https://www.producthunt.com/products/docker",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
         {
           "subject": "Product Hunt Launch: InteraOne",
           "body": "Open-source Intercom & Zendesk alternative with AI agents",
@@ -886,90 +1021,9 @@
           "extras": {
             "data_origin": "Product Hunt"
           }
-        },
-        {
-          "subject": "Product Hunt Launch: Tabletop by Google Labs",
-          "body": "Build interactive group experiences with AI.",
-          "timestamp": "2026-11-14T11:20:02",
-          "url": "https://www.producthunt.com/products/google-labs",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: HiringNow",
-          "body": "AI job agent that finds & apply for jobs before anyone else.",
-          "timestamp": "2026-11-14T11:20:02",
-          "url": "https://www.producthunt.com/products/hiringnow",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Kokonut UI",
-          "body": "Open-source UI components for your AI agent",
-          "timestamp": "2026-11-14T11:20:02",
-          "url": "https://www.producthunt.com/products/kokonutui",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: CodeMesh",
-          "body": "Cut AI coding costs by 90%",
-          "timestamp": "2026-11-14T11:20:02",
-          "url": "https://www.producthunt.com/products/codemesh-2",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Aboard Sign",
-          "body": "Email a contract, CC sign@aboard.com and collect signatures",
-          "timestamp": "2026-11-14T11:20:02",
-          "url": "https://www.producthunt.com/products/aboard-sign",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Antelog",
-          "body": "Stops AI coding agents from leaking or destroying your data",
-          "timestamp": "2026-11-14T11:20:02",
-          "url": "https://www.producthunt.com/products/antelog",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Thunder",
-          "body": "A blazing-fast, persistent, key-value AI workload database",
-          "timestamp": "2026-11-14T11:20:02",
-          "url": "https://www.producthunt.com/products/thunder-3",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Horef Rings",
-          "body": "Any metric on any Apple Watch face, plus a daily score",
-          "timestamp": "2026-11-14T11:20:02",
-          "url": "https://www.producthunt.com/products/horef-rings",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Businesses in ChatGPT",
-          "body": "Help customers discover your business through ChatGPT",
-          "timestamp": "2026-11-14T11:20:02",
-          "url": "https://www.producthunt.com/products/openai",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
         }
       ]
     }
   },
-  "summary": "**Key Developments and Trends in AI:**\n\nHere are 4-6 key points summarizing the latest developments in AI:\n\n* **Rise of Agentic AI**: The past week has seen a surge in the launch of product hunts for agentic AI, which allow users to create and manage their own AI agents. Examples include InteraOne, an open-source Intercom & Zendesk alternative with AI agents; Tello, an AI team companion; and Noteshell, an AI teammate that builds and runs your workspace.\n* **Open-Source AI Projects**: There has been a significant increase in open-source AI projects, with platforms like Pinecall, an open-source platform for voice AI agents, and Rakazo, an open-source Grok Bot alternative. These projects are making it easier for developers to create and customize their own AI agents.\n* **Expansion of AI Capabilities**: Many new AI products and platforms have expanded AI capabilities to various industries and use cases, including e-commerce, productivity, entertainment, healthcare, and more. Examples include the AI Canvas, a design system for AI agents, and Arcade, an AI video generator for marketing teams.\n* **Advancements in Language Models**: The latest product launches have showcased significant advancements in language models, with the launch of new AI models such as GPT-6.2 Astra and Sol by OpenAI. These models are capable of more complex and nuanced language processing.\n* **Improvements in UX and Intuitiveness**: Many of the new AI products have focused on making AI more accessible and intuitive, with platforms like Lasso, which allows users to draw on their Mac screen and let AI agents see it, and Canvas by AgentGrid.io, which provides a visual way to collaborate with AI.\n\n**Trend: Increased Adoption of Agentic AI**\n\nAgentic AI appears to be the most prominent trend among the latest product launches, with a significant number of platforms and products focusing on creating and managing AI agents. This trend is driven by the increasing demand for AI-powered solutions that can automate tasks and provide personalized experiences. As Agentic AI becomes more widespread, we can expect to see more innovative applications and integrations in various industries and use cases."
+  "summary": "Here are 4-6 key developments with insight, along with a trend:\n\n**Key Developments:**\n\n1. **Growing AI Ecosystem:** The recent flood of product launches on Product Hunt suggests that the AI ecosystem is rapidly expanding, with new tools, platforms, and services emerging to cater to the growing demand for AI-driven solutions. This trend indicates a significant acceleration in the adoption of AI technology across various industries.\n2. **Increased Focus on AI Agents:** The launch of several AI agent-related products, such as WaitFeed, Alter Contacts, and Incredible Agents, highlights the growing importance of AI agents in streamlining business processes, improving customer experience, and enhancing productivity.\n3. **Advancements in AI-powered Design Tools:** Products like UI SDK, Canvas by AgentGrid.io, and Agentic Design Canvas demonstrate the increasing role of AI in design and development, enabling faster and more efficient creation of user interfaces and experiences.\n4. **Rise of AI-powered Tools for Productivity and Organization:** Tools like Noteshell, Tecla, and Rox aim to improve productivity, organization, and time management by leveraging AI capabilities to automate tasks, suggest improvements, and provide personalized insights.\n5. **Growing Interest in Conversational AI:** With the launch of products like GPT-6.2 Astra and Sol, and OpenAI models, there is a growing interest in conversational AI and its potential applications in customer service, language translation, and content creation.\n6. **Increased Focus on AI Security and Compliance:** The launch of products like WorldInMotion and Confidential Cloud indicates a growing awareness of the need for secure and compliant AI solutions, suggesting that businesses are becoming more mindful of data protection and regulatory requirements.\n\n**Trend:**\n\n* **Mainstream Adoption of AI:** The sheer number of product launches on Product Hunt suggests that AI is becoming increasingly mainstream, with more businesses and individuals adopting AI-driven solutions to improve efficiency, productivity, and customer experience.\n\nOverall, these developments indicate a rapidly evolving AI landscape, with a growing focus on AI agents, design tools, productivity, conversational AI, and security and compliance."
 }
