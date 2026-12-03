@@ -1,24 +1,447 @@
 {
   "cutoff": 7,
-  "timestamp": "2026-12-01T18:49:30.799Z",
+  "timestamp": "2026-12-03T00:00:17.021Z",
   "categories": {
     "news": {
-      "count": 49,
+      "count": 83,
       "items": [
         {
-          "subject": "Product Hunt Launch: Adject 3.0",
-          "body": "AI agent for product data, listings and visuals",
-          "timestamp": "2026-11-30T08:42:02",
-          "url": "https://www.producthunt.com/products/adject",
+          "subject": "Product Hunt Launch: Singularity",
+          "body": "Paid Marketing Agentified",
+          "timestamp": "2026-12-02T11:12:02",
+          "url": "https://www.producthunt.com/products/hawky-3",
           "extras": {
             "data_origin": "Product Hunt"
           }
         },
         {
-          "subject": "Product Hunt Launch: MAI Cyber 2 Flash",
-          "body": "Microsoft’s low-cost security AI with a 1M-token context",
-          "timestamp": "2026-11-30T08:42:02",
-          "url": "https://www.producthunt.com/products/mai-image-2-3",
+          "subject": "Product Hunt Launch: Keynod",
+          "body": "Let AI agents use your API keys without ever seeing them",
+          "timestamp": "2026-12-02T11:12:02",
+          "url": "https://www.producthunt.com/products/keynod",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Amazon Ergo",
+          "body": "Amazon's open-weight coding AI at 400+ tokens/sec",
+          "timestamp": "2026-12-02T11:12:02",
+          "url": "https://www.producthunt.com/products/amazon-ergo",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Tailwing",
+          "body": "The most private AI note-taker, free and on your Mac",
+          "timestamp": "2026-12-02T11:12:02",
+          "url": "https://www.producthunt.com/products/tailwing",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Atelier by Drippy",
+          "body": "AI-Powered 3D Creative Studio for Modern Streetwear Brands",
+          "timestamp": "2026-12-02T11:12:02",
+          "url": "https://www.producthunt.com/products/drippy-beta",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Atelier Social MCP",
+          "body": "Let your AI agent run your social media",
+          "timestamp": "2026-12-02T11:12:02",
+          "url": "https://www.producthunt.com/products/atelier-social-mcp",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Ritemark",
+          "body": "Your AI, extended from one chat box to all your documents",
+          "timestamp": "2026-12-02T11:12:02",
+          "url": "https://www.producthunt.com/products/ritemark",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Tethered",
+          "body": "Power Management and Automation for Mac",
+          "timestamp": "2026-12-02T11:12:02",
+          "url": "https://www.producthunt.com/products/tethered",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: HobCrew",
+          "body": "Ready-made AI crews for everyday routines",
+          "timestamp": "2026-12-02T11:12:02",
+          "url": "https://www.producthunt.com/products/hobcrew",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Wellows 2.0",
+          "body": "Get cited in ChatGPT and Google AI, and stay cited",
+          "timestamp": "2026-12-02T11:12:02",
+          "url": "https://www.producthunt.com/products/wellows-3",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: GWork",
+          "body": "A safe way to bring AI to employees where they already work",
+          "timestamp": "2026-12-02T11:12:02",
+          "url": "https://www.producthunt.com/products/gptbots-ai",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Phanera",
+          "body": "Open-source AI personas that usability test your website",
+          "timestamp": "2026-12-02T11:12:02",
+          "url": "https://www.producthunt.com/products/phanera",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Software Factory Security",
+          "body": "Access control for fleets of AI coding agents",
+          "timestamp": "2026-12-02T11:12:02",
+          "url": "https://www.producthunt.com/products/permit-io",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Localhero.ai",
+          "body": "Make your app multilingual",
+          "timestamp": "2026-12-02T11:12:02",
+          "url": "https://www.producthunt.com/products/localhero-ai",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Landbase",
+          "body": "Go beyond web search with business data built for AI agents.",
+          "timestamp": "2026-12-02T11:12:02",
+          "url": "https://www.producthunt.com/products/landbase",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: SoKal: Shared Calendar",
+          "body": "Plan with friends & family through Claude, ChatGPT or Gemini",
+          "timestamp": "2026-12-02T11:12:02",
+          "url": "https://www.producthunt.com/products/sokal",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: HRun",
+          "body": "Launch AI coding sessions across Mac & SSH hosts in 1 click",
+          "timestamp": "2026-12-02T11:12:02",
+          "url": "https://www.producthunt.com/products/hrun",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: AssemblyAI now on SageMaker",
+          "body": "Real-time Speech-to-Text for voice agents, inside your VPC",
+          "timestamp": "2026-12-02T11:12:02",
+          "url": "https://www.producthunt.com/products/assemblyai",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Squire",
+          "body": "Run a 24/7 company of AI agents in the cloud",
+          "timestamp": "2026-12-02T11:12:02",
+          "url": "https://www.producthunt.com/products/squire-7",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: withvibe",
+          "body": "Self-hosted AI dev environments your whole team can join",
+          "timestamp": "2026-12-02T11:12:02",
+          "url": "https://www.producthunt.com/products/withvibe",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: PromptBlox",
+          "body": "Describe a Roblox game and AI builds it in your browser",
+          "timestamp": "2026-12-02T04:00:01",
+          "url": "https://www.producthunt.com/products/promptblox",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Inba : Slack for Agents & Humans",
+          "body": "A group chat where your AI agents share context",
+          "timestamp": "2026-12-02T04:00:01",
+          "url": "https://www.producthunt.com/products/inba",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Papaya",
+          "body": "Continuously improve the quality of your AI agents",
+          "timestamp": "2026-12-02T04:00:01",
+          "url": "https://www.producthunt.com/products/papaya-5",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Atlaso Memory Gateway",
+          "body": "One memory API for 300+ AI models",
+          "timestamp": "2026-12-02T04:00:01",
+          "url": "https://www.producthunt.com/products/atlaso",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: DripRaven",
+          "body": "Run WhatsApp campaigns from the AI you already use",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/dripraven",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Aulopolis 2.0",
+          "body": "Turn ideas into interactive web presentations with AI",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/aulopolis-slides",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Hexby.ai",
+          "body": "Design directly in your codebase with your agents & team",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/hexby-ai",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: RELAI Agent Eval Loop",
+          "body": "Make your coding agent measurably better at your codebase",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/relai-agent-eval-loop",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Tally",
+          "body": "Your expenses, tracked by AI",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/tally-15",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Human+",
+          "body": "AI roleplay for sales, management & difficult conversations.",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/human-6",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: PromptFix 2.1",
+          "body": "Better AI answers in one click, now on iPhone",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/prompt-debugger-and-template-library",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: VideoGen ChatGPT Plugin",
+          "body": "Generate and edit videos in ChatGPT; ChatGPT video generator",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/videogen",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Samva",
+          "body": "Give your AI agent an inbox and a WhatsApp number",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/samva",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Inba",
+          "body": "A group chat where your AI agents share context",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/inba",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: QuickVOC",
+          "body": "The CRM with an AI agent that answers, follows up and calls",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/quickvoc",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: keypaste",
+          "body": "A local password manager your AI agents ask before using",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/keypaste-2",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Excellent",
+          "body": "Find and stop what your AI agents get wrong",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/excellent-for-mac",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Responsly AI",
+          "body": "AI that replies to your Google reviews for you",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/responsly-ai",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Jinko",
+          "body": "Travel search and booking infrastructure for AI agents",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/jinko",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Conviction",
+          "body": "Describe a market idea, backtest it, let AI agents trade it",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/conviction-4",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Orchestra Personal",
+          "body": "One shared memory for your AI chats, coding sessions & files",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/orchestra-personal",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: returnmd",
+          "body": "See which AI agents visit your website & serve them markdown",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/returnmd",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: AdLab AI",
+          "body": "The ad tracker you run from Claude or ChatGPT",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/adlab-ai",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Browser Layer",
+          "body": "A terminal browser for AI agents",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/browser-layer",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Mistral Clipstral",
+          "body": "Mistral's 1.2B open model for multimodal retrieval",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/mistral-7b",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: RecPix",
+          "body": "Your AI agent records and edits your product tutorials",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/recpix",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: One",
+          "body": "The trust layer for AI agents",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/one-11",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: AWS Quick Docs, Sheets & Slides",
+          "body": "Amazon's AI-native alternative to Microsoft Office",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Tend",
+          "body": "let anyone book a paid meeting with you",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/tend-6",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -28,6 +451,15 @@
           "body": "AI agents build integrations your customers can customize",
           "timestamp": "2026-11-30T08:42:02",
           "url": "https://www.producthunt.com/products/fastn-ai",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: MAI Cyber 2 Flash",
+          "body": "Microsoft’s low-cost security AI with a 1M-token context",
+          "timestamp": "2026-11-30T08:42:02",
+          "url": "https://www.producthunt.com/products/mai-image-2-3",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -132,37 +564,10 @@
           }
         },
         {
-          "subject": "Product Hunt Launch: Tallhorn",
-          "body": "A native MongoDB client where AI agents ask before writing.",
-          "timestamp": "2026-11-28T12:31:02",
-          "url": "https://www.producthunt.com/products/tallhorn",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: gutcheck",
-          "body": "Check your gut against the internet, inside Claude Code",
-          "timestamp": "2026-11-28T12:31:02",
-          "url": "https://www.producthunt.com/products/gutcheck-2",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: airoom",
-          "body": "An open-source control room for your Claude Code agents",
-          "timestamp": "2026-11-28T12:31:02",
-          "url": "https://www.producthunt.com/products/airoom",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: RetainIQ",
-          "body": "Know which customers need attention, why & what to do next",
-          "timestamp": "2026-11-28T12:31:02",
-          "url": "https://www.producthunt.com/products/retainiq-2",
+          "subject": "Product Hunt Launch: Adject 3.0",
+          "body": "AI agent for product data, listings and visuals",
+          "timestamp": "2026-11-30T08:42:02",
+          "url": "https://www.producthunt.com/products/adject",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -177,21 +582,48 @@
           }
         },
         {
+          "subject": "Product Hunt Launch: Tallhorn",
+          "body": "A native MongoDB client where AI agents ask before writing.",
+          "timestamp": "2026-11-28T12:31:02",
+          "url": "https://www.producthunt.com/products/tallhorn",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: RetainIQ",
+          "body": "Know which customers need attention, why & what to do next",
+          "timestamp": "2026-11-28T12:31:02",
+          "url": "https://www.producthunt.com/products/retainiq-2",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: airoom",
+          "body": "An open-source control room for your Claude Code agents",
+          "timestamp": "2026-11-28T12:31:02",
+          "url": "https://www.producthunt.com/products/airoom",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: gutcheck",
+          "body": "Check your gut against the internet, inside Claude Code",
+          "timestamp": "2026-11-28T12:31:02",
+          "url": "https://www.producthunt.com/products/gutcheck-2",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
           "subject": "Replay: From Swipe to Scale: How Tinder Became #1 (2024)",
           "body": "How do you build a network product when it only works if everyone around you is already using it? Originally recorded in 2024, Tinder founder Sean Rad explains how the company went from a few hundred users to the world’s #1 dating app.\nSean joins a16z General Partner Andrew Chen to unpack Tinder’s early product decisions, why the team avoided mass marketing in favor of building density on college campuses, and how the swipe experience grew out of designing specifically for mobile.\nThey also discuss why product-market fit has to come before marketing, how Tinder learned from failed features, and why listening to users mattered more than competitors or the press.",
           "timestamp": "2026-11-28T03:36:02",
           "url": "https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J",
           "extras": {
             "data_origin": "a16z"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Chunkify",
-          "body": "Video Streaming API for Developers & AI Agents",
-          "timestamp": "2026-11-26T09:00:01",
-          "url": "https://www.producthunt.com/products/chunkify",
-          "extras": {
-            "data_origin": "Product Hunt"
           }
         },
         {
@@ -226,6 +658,15 @@
           "body": "Control AI coding agents from your phone",
           "timestamp": "2026-11-26T09:00:01",
           "url": "https://www.producthunt.com/products/whipdesk",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Chunkify",
+          "body": "Video Streaming API for Developers & AI Agents",
+          "timestamp": "2026-11-26T09:00:01",
+          "url": "https://www.producthunt.com/products/chunkify",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -294,15 +735,6 @@
           }
         },
         {
-          "subject": "Product Hunt Launch: OpenEight",
-          "body": "The deterministic control layer for AI agents",
-          "timestamp": "2026-11-26T04:00:02",
-          "url": "https://www.producthunt.com/products/openeight",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
           "subject": "Product Hunt Launch: CodeRabbit Verify",
           "body": "AI agent that tests your running app on every pull request",
           "timestamp": "2026-11-26T04:00:02",
@@ -312,136 +744,10 @@
           }
         },
         {
-          "subject": "Product Hunt Launch: MemoryWorks",
-          "body": "Company memory for people and AI agents",
-          "timestamp": "2026-11-25T09:09:01",
-          "url": "https://www.producthunt.com/products/memoryworks",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Qube",
-          "body": "An AI agent for anyone with the model of your choice",
-          "timestamp": "2026-11-25T09:09:01",
-          "url": "https://www.producthunt.com/products/qube-6",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: PartGenie 2.0",
-          "body": "The AI workspace for hardware engineering",
-          "timestamp": "2026-11-25T09:09:01",
-          "url": "https://www.producthunt.com/products/partgenie",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: eluna",
-          "body": "Period tracker for couples that explains WHY, not just WHEN",
-          "timestamp": "2026-11-25T09:09:01",
-          "url": "https://www.producthunt.com/products/eluna",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Homa IR Test",
-          "body": "heath is main things",
-          "timestamp": "2026-11-25T09:09:01",
-          "url": "https://www.producthunt.com/products/homa-ir-test",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: VibeCode.surf",
-          "body": "AI code editor where agents build, run and test your app",
-          "timestamp": "2026-11-25T09:09:01",
-          "url": "https://www.producthunt.com/products/vibecode-surf",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Hai",
-          "body": "Your AI assistant that actually makes the phone call",
-          "timestamp": "2026-11-25T09:09:01",
-          "url": "https://www.producthunt.com/products/hai-4",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: MAGI-2",
-          "body": "Sand AI's 480B model for cinematic video generation",
-          "timestamp": "2026-11-25T09:09:01",
-          "url": "https://www.producthunt.com/products/magi-1",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: SteerLatch",
-          "body": "Connect MCP-compatible AIs to your computer",
-          "timestamp": "2026-11-25T09:09:01",
-          "url": "https://www.producthunt.com/products/steerlatch",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: 3way.Social MCP",
-          "body": "Ask your AI to find link partners. You approve the deals.",
-          "timestamp": "2026-11-25T09:09:01",
-          "url": "https://www.producthunt.com/products/3way-social",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: MyClaw 3.0",
-          "body": "Build an always-on AI team with shared memory",
-          "timestamp": "2026-11-25T09:09:01",
-          "url": "https://www.producthunt.com/products/myclaw-3-0",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Canva MCP",
-          "body": "Turn any AI agent into a creative powerhouse",
-          "timestamp": "2026-11-25T09:09:01",
-          "url": "https://www.producthunt.com/products/canva",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Airbot",
-          "body": "The AI chief of staff that texts you first",
-          "timestamp": "2026-11-25T09:09:01",
-          "url": "https://www.producthunt.com/products/airbots",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Notely",
-          "body": "Notion-grade power & BYOK AI, stored locally in SQLite",
-          "timestamp": "2026-11-25T09:09:01",
-          "url": "https://www.producthunt.com/products/notely-8",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: tday.com",
-          "body": "AI-recorded Screen Studio style editable demos",
-          "timestamp": "2026-11-25T04:00:02",
-          "url": "https://www.producthunt.com/products/tday",
+          "subject": "Product Hunt Launch: OpenEight",
+          "body": "The deterministic control layer for AI agents",
+          "timestamp": "2026-11-26T04:00:02",
+          "url": "https://www.producthunt.com/products/openeight",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -449,5 +755,5 @@
       ]
     }
   },
-  "summary": "**Key Developments and Insights**\n\nHere are 6 key developments and 1 trend observed from the provided data:\n\n* **Increased focus on AI product releases**: With 49 new product releases, it's clear that AI has become a significant area of focus for startups and entrepreneurs.\n* **AI agent innovations**: Several new AI agents have been released, including Adject, Fastn, Parallel AI for Google Ads, and others, which can automate various tasks and processes.\n* **AI-powered marketing and advertising**: Product launches like Parallel AI for Google Ads, Trophy 2.0, and others indicate a growing emphasis on AI-powered marketing and advertising tools.\n* **AI-driven creative services**: The releases of MusicProductionAI, Superframes, and other products highlight the increasing use of AI in creative services, such as music production, video editing, and design.\n* **AI workspace and collaboration tools**: New products like Qube, PartGenie 2.0, and Canva MCP show a growing demand for AI-powered workspace and collaboration tools.\n* **AI security and audit solutions**: Releases like SIGSHIP, Ottante, and others indicate a growing focus on AI security and audit solutions.\n\n**Trend: Integration of AI with various industries and services**\n\nThe trend observed from the data is the increasing integration of AI with various industries and services, including marketing, advertising, creative services, workspace and collaboration, and security. As AI technology advances, we can expect to see more innovative applications and integrations across various sectors."
+  "summary": "**Product Hunt Launches for AI and Product Development**\n\nKey Developments:\n\n* **AI Agent Tools**: Several launches offer tools for managing and automating AI agents, including Inba (group chat for AI agents), Phanera (open-source AI personas), and Ritemark (extends AI from one chat box to all documents).\n* **Productivity and Utility**: Product launches focus on improving productivity and utility, such as WhipDesk (control AI coding agents from phones), Flurra (edit videos with Claude or ChatGPT), and CodeRabbit Verify (AI agent for testing running apps).\n* **Design and Creativity**: New launches enable design and creativity, including Atelier by Drippy (AI-powered 3D creative studio), Hexby.ai (design directly in codebase with AI agents), and MusicProductionAI (make music from prompts or hum).\n* **Security and Control**: Several product launches aim to improve security and control, including Software Factory Security (access control for AI coding agents), Browser Layer (terminal browser for AI agents), and One (trust layer for AI agents).\n* **Marketing and Advertising**: New launches offer marketing and advertising tools, such as AdLab AI (ad tracker for Claude or ChatGPT), Parallel AI for Google Ads (audit, build, and run campaigns safely), and PromptBlox (describes a Roblox game, and AI builds it in the browser).\n* **E-commerce and Sales**: Several product launches focus on e-commerce and sales, including AEOsome (helps stores get products recommended by AI), Adject 3.0 (AI agent for product data, listings, and visuals), and Human+ (AI roleplay for sales, management, and difficult conversations).\n\n**Trend:** The recent Product Hunt launches showcase a growing interest in AI-powered tools and productivity solutions. Many product launches focus on improving the management and automation of AI agents, enhancing productivity and utility, and providing design, creativity, security, marketing, and e-commerce solutions. This trend indicates a shift towards leveraging AI to streamline business operations and improve customer experiences."
 }
