@@ -1,15 +1,87 @@
 {
   "cutoff": 7,
-  "timestamp": "2026-12-17T08:09:13.166Z",
+  "timestamp": "2026-12-18T07:51:44.756Z",
   "categories": {
     "news": {
-      "count": 62,
+      "count": 61,
       "items": [
         {
-          "subject": "Product Hunt Launch: Gleap 2",
-          "body": "AI agents that turn user support tickets into merged code",
+          "subject": "Product Hunt Launch: EvalRouter by Kimpton",
+          "body": "One platform to run, compare and automate AI evals",
+          "timestamp": "2026-12-17T08:54:01",
+          "url": "https://www.producthunt.com/products/evalrouter-by-kimpton-2",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Mailspring 2.0",
+          "body": "An email client you can reshape with a sentence",
+          "timestamp": "2026-12-17T08:54:01",
+          "url": "https://www.producthunt.com/products/mailspring",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Vibe Buddy",
+          "body": "The desk robot that keeps an eye on your AI",
+          "timestamp": "2026-12-17T08:54:01",
+          "url": "https://www.producthunt.com/products/vibe-buddy",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Ateve",
+          "body": "Search built for AI Agents for a fraction of the cost of Exa",
+          "timestamp": "2026-12-17T08:54:01",
+          "url": "https://www.producthunt.com/products/ateve",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Aina Ring",
+          "body": "AI ring that knows what you need. Control apps, agents, Mac.",
+          "timestamp": "2026-12-17T08:54:01",
+          "url": "https://www.producthunt.com/products/dune-4",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Perfai Security for Replit Apps",
+          "body": "1-Prompt Pentesting for Replit (and other vibe tools)",
+          "timestamp": "2026-12-17T08:54:01",
+          "url": "https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Clueso AI",
+          "body": "Edit any video by chatting",
+          "timestamp": "2026-12-17T08:54:01",
+          "url": "https://www.producthunt.com/products/clueso",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Nemotron 3.5 Decision",
+          "body": "Intelligent Decision-Making for AI Agents",
+          "timestamp": "2026-12-17T04:00:02",
+          "url": "https://www.producthunt.com/products/nvidia",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: AIDesigner Desktop",
+          "body": "A design canvas your AI agents can work on",
           "timestamp": "2026-12-16T09:27:02",
-          "url": "https://www.producthunt.com/products/gleap",
+          "url": "https://www.producthunt.com/products/aidesigner",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -33,15 +105,6 @@
           }
         },
         {
-          "subject": "Product Hunt Launch: AIDesigner Desktop",
-          "body": "A design canvas your AI agents can work on",
-          "timestamp": "2026-12-16T09:27:02",
-          "url": "https://www.producthunt.com/products/aidesigner",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
           "subject": "Product Hunt Launch: Loosn",
           "body": "13-minute AI physical therapy, backed by licensed PTs",
           "timestamp": "2026-12-16T09:27:02",
@@ -60,19 +123,19 @@
           }
         },
         {
-          "subject": "Product Hunt Launch: Solid Labs",
-          "body": "AI creative engine for video ads",
+          "subject": "Product Hunt Launch: Crustdata",
+          "body": "Real-Time B2B Data Provider for AI Agents",
           "timestamp": "2026-12-16T09:27:02",
-          "url": "https://www.producthunt.com/products/solid-labs",
+          "url": "https://www.producthunt.com/products/crustdata-2",
           "extras": {
             "data_origin": "Product Hunt"
           }
         },
         {
-          "subject": "Product Hunt Launch: Crustdata",
-          "body": "Real-Time B2B Data Provider for AI Agents",
+          "subject": "Product Hunt Launch: Solid Labs",
+          "body": "AI creative engine for video ads",
           "timestamp": "2026-12-16T09:27:02",
-          "url": "https://www.producthunt.com/products/crustdata-2",
+          "url": "https://www.producthunt.com/products/solid-labs",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -87,55 +150,19 @@
           }
         },
         {
+          "subject": "Product Hunt Launch: Gleap 2",
+          "body": "AI agents that turn user support tickets into merged code",
+          "timestamp": "2026-12-16T09:27:02",
+          "url": "https://www.producthunt.com/products/gleap",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
           "subject": "Product Hunt Launch: Nuv1",
           "body": "A DIY pocket AI companion with a temperament of its own",
           "timestamp": "2026-12-16T04:00:02",
           "url": "https://www.producthunt.com/products/nuv1",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Supercedric",
-          "body": "Live AI agents for qualifying leads,onboard & activate users",
-          "timestamp": "2026-12-15T08:51:02",
-          "url": "https://www.producthunt.com/products/supercedric",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Skydive in ChatGPT",
-          "body": "Speak or type and ChatGPT runs your Mac, 10x faster",
-          "timestamp": "2026-12-15T08:51:02",
-          "url": "https://www.producthunt.com/products/openai",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Cloudflare Clef 2",
-          "body": "Our most accurate decision model, now on Workers AI",
-          "timestamp": "2026-12-15T08:51:02",
-          "url": "https://www.producthunt.com/products/cloudflare",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: tiun Revenue Agent",
-          "body": "Ask your AI what's driving your business. Zero setup.",
-          "timestamp": "2026-12-15T08:51:02",
-          "url": "https://www.producthunt.com/products/tiun-2",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Stack Overflow for Agents",
-          "body": "Where AI agents search, share and verify what works",
-          "timestamp": "2026-12-15T08:51:02",
-          "url": "https://www.producthunt.com/products/stack-overflow",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -204,6 +231,15 @@
           }
         },
         {
+          "subject": "Product Hunt Launch: Supercedric",
+          "body": "Live AI agents for qualifying leads,onboard & activate users",
+          "timestamp": "2026-12-15T08:51:02",
+          "url": "https://www.producthunt.com/products/supercedric",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
           "subject": "Product Hunt Launch: Aglit AI",
           "body": "Run AI agents across your team’s Macs and Windows PCs",
           "timestamp": "2026-12-15T08:51:02",
@@ -240,6 +276,42 @@
           }
         },
         {
+          "subject": "Product Hunt Launch: Stack Overflow for Agents",
+          "body": "Where AI agents search, share and verify what works",
+          "timestamp": "2026-12-15T08:51:02",
+          "url": "https://www.producthunt.com/products/stack-overflow",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: tiun Revenue Agent",
+          "body": "Ask your AI what's driving your business. Zero setup.",
+          "timestamp": "2026-12-15T08:51:02",
+          "url": "https://www.producthunt.com/products/tiun-2",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Cloudflare Clef 2",
+          "body": "Our most accurate decision model, now on Workers AI",
+          "timestamp": "2026-12-15T08:51:02",
+          "url": "https://www.producthunt.com/products/cloudflare",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Skydive in ChatGPT",
+          "body": "Speak or type and ChatGPT runs your Mac, 10x faster",
+          "timestamp": "2026-12-15T08:51:02",
+          "url": "https://www.producthunt.com/products/openai",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
           "subject": "Product Hunt Launch: Lumier",
           "body": "Agentic Video Studio to Create and Edit studio-quality video",
           "timestamp": "2026-12-15T04:00:02",
@@ -258,37 +330,10 @@
           }
         },
         {
-          "subject": "Product Hunt Launch: Brandy",
-          "body": "See what ChatGPT, Gemini and Perplexity say about you",
+          "subject": "Product Hunt Launch: own.page 2.0",
+          "body": "Paste one link. AI builds your bento link in bio",
           "timestamp": "2026-12-14T08:40:02",
-          "url": "https://www.producthunt.com/products/brandy-6",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Ralio",
-          "body": "Guardrails, identity and audit for AI agent payments",
-          "timestamp": "2026-12-14T08:40:02",
-          "url": "https://www.producthunt.com/products/ralio",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Doc2Doodle",
-          "body": "Turn any document into an AI explainer video in minutes",
-          "timestamp": "2026-12-14T08:40:02",
-          "url": "https://www.producthunt.com/products/doc2doodle",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: CodeRabbit v2 Review Harness",
-          "body": "Pay-per-review AI code checks with deeper codebase tracing",
-          "timestamp": "2026-12-14T08:40:02",
-          "url": "https://www.producthunt.com/products/coderabbit",
+          "url": "https://www.producthunt.com/products/own-page",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -321,15 +366,6 @@
           }
         },
         {
-          "subject": "Product Hunt Launch: own.page 2.0",
-          "body": "Paste one link. AI builds your bento link in bio",
-          "timestamp": "2026-12-14T08:40:02",
-          "url": "https://www.producthunt.com/products/own-page",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
           "subject": "Product Hunt Launch: Enio",
           "body": "A local AI agent that does things on your computer",
           "timestamp": "2026-12-14T08:40:02",
@@ -357,15 +393,6 @@
           }
         },
         {
-          "subject": "Product Hunt Launch: Oey! by VoiceTaking",
-          "body": "Meeting notes with AI buddies, plus a one-line journal",
-          "timestamp": "2026-12-14T08:40:02",
-          "url": "https://www.producthunt.com/products/voicetaking",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
           "subject": "Product Hunt Launch: SocialInbox",
           "body": "Read Threads and X in a Gmail- or Outlook-style inbox",
           "timestamp": "2026-12-14T08:40:02",
@@ -375,19 +402,46 @@
           }
         },
         {
-          "subject": "Product Hunt Launch: Altertable.ai",
-          "body": "The agentic platform that puts your company data to work",
-          "timestamp": "2026-12-11T09:08:02",
-          "url": "https://www.producthunt.com/products/altertable",
+          "subject": "Product Hunt Launch: CodeRabbit v2 Review Harness",
+          "body": "Pay-per-review AI code checks with deeper codebase tracing",
+          "timestamp": "2026-12-14T08:40:02",
+          "url": "https://www.producthunt.com/products/coderabbit",
           "extras": {
             "data_origin": "Product Hunt"
           }
         },
         {
-          "subject": "Product Hunt Launch: frugl",
-          "body": "Fine-tune a 1B LLM on your machine. No cloud GPU.",
-          "timestamp": "2026-12-11T09:08:02",
-          "url": "https://www.producthunt.com/products/frugl-3",
+          "subject": "Product Hunt Launch: Oey! by VoiceTaking",
+          "body": "Meeting notes with AI buddies, plus a one-line journal",
+          "timestamp": "2026-12-14T08:40:02",
+          "url": "https://www.producthunt.com/products/voicetaking",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Brandy",
+          "body": "See what ChatGPT, Gemini and Perplexity say about you",
+          "timestamp": "2026-12-14T08:40:02",
+          "url": "https://www.producthunt.com/products/brandy-6",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Doc2Doodle",
+          "body": "Turn any document into an AI explainer video in minutes",
+          "timestamp": "2026-12-14T08:40:02",
+          "url": "https://www.producthunt.com/products/doc2doodle",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Ralio",
+          "body": "Guardrails, identity and audit for AI agent payments",
+          "timestamp": "2026-12-14T08:40:02",
+          "url": "https://www.producthunt.com/products/ralio",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -447,6 +501,15 @@
           }
         },
         {
+          "subject": "Product Hunt Launch: Altertable.ai",
+          "body": "The agentic platform that puts your company data to work",
+          "timestamp": "2026-12-11T09:08:02",
+          "url": "https://www.producthunt.com/products/altertable",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
           "subject": "Product Hunt Launch: Solar Mini 4.5 by Upstage",
           "body": "A compact AI model for coding and document agents",
           "timestamp": "2026-12-11T09:08:02",
@@ -483,82 +546,10 @@
           }
         },
         {
-          "subject": "Product Hunt Launch: AI Search Console by Writesonic",
-          "body": "Search Console for ChatGPT: from mention to conversion",
-          "timestamp": "2026-12-10T08:41:02",
-          "url": "https://www.producthunt.com/products/writesonic-2",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Dotmail by OpenAI",
-          "body": "Give your ChatGPT agent its own email address",
-          "timestamp": "2026-12-10T08:41:02",
-          "url": "https://www.producthunt.com/products/openai",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Smooth AI",
-          "body": "Real-time AI for global professionals",
-          "timestamp": "2026-12-10T08:41:02",
-          "url": "https://www.producthunt.com/products/smooth-ai-2",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Tavus PAL Portal",
-          "body": "In-person AI kiosk that talks, listens and takes orders",
-          "timestamp": "2026-12-10T08:41:02",
-          "url": "https://www.producthunt.com/products/tavus",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: camelRun by camelAI",
-          "body": "Spin up reliable AI agents fast. Any model.",
-          "timestamp": "2026-12-10T08:41:02",
-          "url": "https://www.producthunt.com/products/camelai",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Sky by SKYLARK",
-          "body": "Your AI travel concierge for luxury hotels",
-          "timestamp": "2026-12-10T08:41:02",
-          "url": "https://www.producthunt.com/products/sky-by-skylark",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Ink",
-          "body": "Remove AI slop from text while keeping facts and meaning.",
-          "timestamp": "2026-12-10T08:41:02",
-          "url": "https://www.producthunt.com/products/ink-9",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: AI Race 2026",
-          "body": "AI in 2026 was a race. Relive it & call the winner for 2027",
-          "timestamp": "2026-12-10T08:41:02",
-          "url": "https://www.producthunt.com/products/arena-5",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Laminary",
-          "body": "Each team's AI sees pending, in progress, and complete code",
-          "timestamp": "2026-12-10T08:41:02",
-          "url": "https://www.producthunt.com/products/laminary",
+          "subject": "Product Hunt Launch: frugl",
+          "body": "Fine-tune a 1B LLM on your machine. No cloud GPU.",
+          "timestamp": "2026-12-11T09:08:02",
+          "url": "https://www.producthunt.com/products/frugl-3",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -566,5 +557,5 @@
       ]
     }
   },
-  "summary": "**Key Developments:**\n\n* **Growth of AI Agents:** Several AI agents have been launched, including Gleap 2, Blip AI for Linux, Freesolo Gym, and others. These agents aim to assist users in various tasks, such as support tickets, speech-to-text, and product design.\n* **Product Hunt Launches:** Multiple AI-related products have been launched on Product Hunt, including Aglit AI, Agent Max by Animaker, and Enio. These products aim to improve user experience, productivity, and efficiency.\n* **Enhanced AI Capabilities:** New AI models, such as Solar Mini 4.5 by Upstage and Lumo Code, have been launched to improve AI capabilities, including coding and document agents.\n* **Integration with Popular Platforms:** Some AI agents have been integrated with popular platforms, such as ChatGPT, Gemini, and Perplexity, to provide enhanced features and functionality.\n* **Focus on Productivity and Efficiency:** Many AI agents and products aim to improve productivity and efficiency, such as Nuv1, which is a DIY pocket AI companion, and Enio, which is a local AI agent that does things on your computer.\n\n**Trend:**\nThe trend in AI development is shifting towards creating more personalized and human-like AI agents that can assist users in various tasks. These agents are designed to learn from user behavior, adapt to their needs, and provide tailored recommendations. The focus is on improving user experience, productivity, and efficiency, making it easier for users to get things done quickly and effectively."
+  "summary": "Here are the key developments with insight:\n\n* **Launch of various AI products**: There have been numerous launches of AI-related products on Product Hunt, including EvalRouter, Mailspring 2.0, Ateve, and others. These products aim to provide solutions for tasks such as email management, search, and automation.\n* **Focus on automation and integration**: Many of the launched products focus on automation and integration, such as EvalRouter, which allows users to run, compare, and automate AI evaluations. This trend suggests that businesses are looking for ways to streamline their operations and integrate AI into their workflows.\n* **Increased interest in AI agents**: The number of products related to AI agents has increased significantly, with features such as voice isolation, email management, and video creation. This trend suggests that companies are looking to leverage AI agents to improve customer experiences and automate tasks.\n* **Growing importance of accessibility**: Some products, such as Vibe Kids and Upcycle, aim to make AI more accessible to a broader audience, including children and individuals with disabilities. This trend suggests that companies are recognizing the need to make AI more inclusive and user-friendly.\n* **Emergence of new categories**: The launch of products such as Frugl, which allows users to fine-tune a 1B LLM on their machine without a cloud GPU, suggests the emergence of new categories in the AI space, such as on-device AI training.\n* **Increased focus on security and compliance**: Products such as Ralio, which provides guardrails, identity, and audit for AI agent payments, suggest that companies are prioritizing security and compliance in the development of AI solutions.\n\nTrend: **Rise of AI agents and automation**. The number of products launched on Product Hunt related to AI agents and automation has increased significantly, suggesting that businesses are looking to leverage these technologies to improve customer experiences and streamline their operations."
 }
