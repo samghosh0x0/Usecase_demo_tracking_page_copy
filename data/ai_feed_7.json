@@ -1,10 +1,109 @@
 {
   "cutoff": 7,
-  "timestamp": "2026-12-30T09:04:04.122Z",
+  "timestamp": "2026-12-31T09:01:58.480Z",
   "categories": {
     "news": {
-      "count": 28,
+      "count": 33,
       "items": [
+        {
+          "subject": "Product Hunt Launch: GitHub Copilot Automations for JetBrains",
+          "body": "Schedule recurring AI coding tasks in JetBrains IDEs",
+          "timestamp": "2026-12-30T08:57:02",
+          "url": "https://www.producthunt.com/products/github-copilot",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Anvil",
+          "body": "Train open models with Claude Code, Codex, or any agent",
+          "timestamp": "2026-12-30T08:57:02",
+          "url": "https://www.producthunt.com/products/anvil-9",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: CPM-o Desktop",
+          "body": "Talk to your AI agent while it works",
+          "timestamp": "2026-12-30T08:57:02",
+          "url": "https://www.producthunt.com/products/minicpm-4-0",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: workflou",
+          "body": "AI wrote your app. Now see how it works.",
+          "timestamp": "2026-12-30T08:57:02",
+          "url": "https://www.producthunt.com/products/workflou",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Magic Middle Click",
+          "body": "Middle click for the Apple Magic Mouse",
+          "timestamp": "2026-12-30T08:57:02",
+          "url": "https://www.producthunt.com/products/magic-middle-click",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: YapShelf",
+          "body": "Turn the AI chats you already have into a second brain",
+          "timestamp": "2026-12-30T08:57:02",
+          "url": "https://www.producthunt.com/products/yapshelf",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: AI USB Hub",
+          "body": "Let your AI agent reboot one USB device at a time",
+          "timestamp": "2026-12-30T08:57:02",
+          "url": "https://www.producthunt.com/products/ai-usb-hub",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Ideogram Canvas",
+          "body": "Build reusable AI workflows for image, video and 3D",
+          "timestamp": "2026-12-30T08:57:02",
+          "url": "https://www.producthunt.com/products/ideogram",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Ask by AllthingsPM",
+          "body": "Ask a product question, see who said it and where",
+          "timestamp": "2026-12-30T04:00:01",
+          "url": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Nuko",
+          "body": "AI-friendly browser-based motion design tool",
+          "timestamp": "2026-12-30T04:00:01",
+          "url": "https://www.producthunt.com/products/nuko",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Roque",
+          "body": "One workspace and shared memory for all your AI agents",
+          "timestamp": "2026-12-30T04:00:01",
+          "url": "https://www.producthunt.com/products/roque",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
         {
           "subject": "Product Hunt Launch: NVIDIA Open Computer Agent (NOCA)",
           "body": "Open-source AI agent for secure computer automation",
@@ -19,6 +118,15 @@
           "body": "Self-hosted AI operating system for your team and agents",
           "timestamp": "2026-12-29T09:03:02",
           "url": "https://www.producthunt.com/products/neuralis",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: World Model for Agentic Commerce",
+          "body": "Stress-test your store checkout with AI agents before launch",
+          "timestamp": "2026-12-28T21:27:02",
+          "url": "https://www.producthunt.com/products/gordon-world-model",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -46,15 +154,6 @@
           "body": "grep for images, built for AI agents",
           "timestamp": "2026-12-28T21:27:02",
           "url": "https://www.producthunt.com/products/visiongrep",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: World Model for Agentic Commerce",
-          "body": "Stress-test your store checkout with AI agents before launch",
-          "timestamp": "2026-12-28T21:27:02",
-          "url": "https://www.producthunt.com/products/gordon-world-model",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -96,15 +195,6 @@
           }
         },
         {
-          "subject": "Product Hunt Launch: Vercel Racing Club",
-          "body": "Race against drivers trained by leading AI models",
-          "timestamp": "2026-12-26T10:41:01",
-          "url": "https://www.producthunt.com/products/vercel",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
           "subject": "Product Hunt Launch: ThinkRail",
           "body": "the agentic IDE that gets better every time you use it",
           "timestamp": "2026-12-26T10:41:01",
@@ -127,6 +217,15 @@
           "body": "One open-source memory for Claude, ChatGPT and Cursor",
           "timestamp": "2026-12-26T10:41:01",
           "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Vercel Racing Club",
+          "body": "Race against drivers trained by leading AI models",
+          "timestamp": "2026-12-26T10:41:01",
+          "url": "https://www.producthunt.com/products/vercel",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -202,63 +301,9 @@
           "extras": {
             "data_origin": "a16z"
           }
-        },
-        {
-          "subject": "Product Hunt Launch: ChatGPT Dot for Meetings",
-          "body": "An AI meeting assistant that acts on your next steps",
-          "timestamp": "2026-12-24T08:40:02",
-          "url": "https://www.producthunt.com/products/openai",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: PlainReq",
-          "body": "Local Git-native .http API client for VS Code & Cursor",
-          "timestamp": "2026-12-24T08:40:02",
-          "url": "https://www.producthunt.com/products/plainreq",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Railway Express",
-          "body": "Give every coding agent its own copy of your cloud stack",
-          "timestamp": "2026-12-24T08:40:02",
-          "url": "https://www.producthunt.com/products/railway-2",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: edie",
-          "body": "Agentic video editor. Edit videos by just describing.",
-          "timestamp": "2026-12-24T04:00:02",
-          "url": "https://www.producthunt.com/products/edie",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Perplexity Search API",
-          "body": "Fast web search for AI agents, rebuilt on 100B+ documents",
-          "timestamp": "2026-12-24T04:00:02",
-          "url": "https://www.producthunt.com/products/perplexity-ai",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: GentleMail",
-          "body": "Open-source email platform on your Cloudflare account",
-          "timestamp": "2026-12-24T04:00:02",
-          "url": "https://www.producthunt.com/products/gentlemail",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
         }
       ]
     }
   },
-  "summary": "**Key Developments in AI:**\n\n* **Secure AI Automation:** NVIDIA launched an open-source AI agent called NVIDIA Open Computer Agent (NOCA), designed for secure computer automation.\n* **Self-Hosted AI:** Neuralis, a self-hosted AI operating system for teams and agents, was launched on Product Hunt.\n* **Cross-Project Messaging:** Claude Cross-Project Messaging allows projects to communicate with each other, showcasing the growing trend of AI integration across platforms.\n* **AI-Powered Tools:** Various AI-powered tools were launched on Product Hunt, including a sound generation feature for ChatGPT and Codex, and a persistent file storage system for AI agents called Vercel Drives.\n* **AI Meeting Assistants:** ChatGPT Dot for Meetings, an AI meeting assistant, was launched on Product Hunt, showcasing the growing trend of AI-powered productivity tools.\n\n**Trend:** **Increased Focus on AI Productivity and Automation:** The recent launches on Product Hunt indicate a growing focus on AI productivity and automation, with a range of tools and solutions being developed to streamline workflows, improve productivity, and enhance collaboration."
+  "summary": "**Key Developments and Insights:**\n\n* **AI for Productivity:** Various AI tools were launched on Product Hunt, showcasing the increasing demand for automation and efficiency in software development, coding, and content creation. Examples include GitHub Copilot Automations for JetBrains, Ideogram Canvas, and Second Brain for AI 4.2.\n* **Open-Source AI Operating Systems:** Neuralis and Airgen are self-hosted AI operating systems designed for teams and AI agents, signifying the growing trend of AI adoption in industries and enterprises.\n* **AI for Security and Compliance:** GPT-6.2 Cyber, an open-source security model, and NVIDIA Open Computer Agent (NOCA) highlight the importance of AI in enhancing security and compliance in the digital landscape.\n* **Collaborative AI:** Roque and Claude Cross-Project Messaging demonstrate the emergence of collaborative AI tools, enabling seamless communication and interaction between AI agents and humans.\n* **AI for Creative Industries:** Nuko and LangChain raven-1 showcase AI's potential in creative industries, such as motion design and AI-powered writing tools.\n* **AI for Education:** NotClass and AI Engineering from Scratch indicate a growing interest in AI-powered educational tools and resources.\n\n**Trend:** **Rise of AI-Centric Ecosystems:** The recent Product Hunt launches highlight the increasing focus on building AI-centric ecosystems, where AI tools and agents interact seamlessly with each other and with humans. This trend is characterized by the emergence of AI operating systems, collaborative AI tools, and AI-powered creative and educational platforms."
 }
