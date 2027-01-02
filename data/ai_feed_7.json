@@ -1,10 +1,55 @@
 {
   "cutoff": 7,
-  "timestamp": "2027-01-01T09:26:41.596Z",
+  "timestamp": "2027-01-02T08:51:57.592Z",
   "categories": {
     "news": {
-      "count": 31,
+      "count": 35,
       "items": [
+        {
+          "subject": "Product Hunt Launch: Skope",
+          "body": "Give your AI agent taste in design",
+          "timestamp": "2027-01-01T08:44:02",
+          "url": "https://www.producthunt.com/products/skope-4",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Omi TeamUp",
+          "body": "AI teammates that own a job and ask before anything goes out",
+          "timestamp": "2027-01-01T08:44:02",
+          "url": "https://www.producthunt.com/products/omi-teamup",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Xiaomi-Robotics-2",
+          "body": "One AI model for 200+ real-world robot tasks",
+          "timestamp": "2027-01-01T08:44:02",
+          "url": "https://www.producthunt.com/products/xiaomi",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: DoTell",
+          "body": "An endless canvas where AI maps out your ideas",
+          "timestamp": "2027-01-01T08:44:02",
+          "url": "https://www.producthunt.com/products/dotell",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: ZipTwig",
+          "body": "Self-hosted short links on your own domain",
+          "timestamp": "2027-01-01T08:44:02",
+          "url": "https://www.producthunt.com/products/ziptwig",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
         {
           "subject": "Product Hunt Launch: Firecrawl People Search",
           "body": "Search 250M+ people directly in ChatGPT and Claude",
@@ -42,46 +87,10 @@
           }
         },
         {
-          "subject": "Product Hunt Launch: Ideogram Canvas",
-          "body": "Build reusable AI workflows for image, video and 3D",
+          "subject": "Product Hunt Launch: Anvil",
+          "body": "Train open models with Claude Code, Codex, or any agent",
           "timestamp": "2026-12-30T08:57:02",
-          "url": "https://www.producthunt.com/products/ideogram",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: AI USB Hub",
-          "body": "Let your AI agent reboot one USB device at a time",
-          "timestamp": "2026-12-30T08:57:02",
-          "url": "https://www.producthunt.com/products/ai-usb-hub",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: YapShelf",
-          "body": "Turn the AI chats you already have into a second brain",
-          "timestamp": "2026-12-30T08:57:02",
-          "url": "https://www.producthunt.com/products/yapshelf",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Magic Middle Click",
-          "body": "Middle click for the Apple Magic Mouse",
-          "timestamp": "2026-12-30T08:57:02",
-          "url": "https://www.producthunt.com/products/magic-middle-click",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: workflou",
-          "body": "AI wrote your app. Now see how it works.",
-          "timestamp": "2026-12-30T08:57:02",
-          "url": "https://www.producthunt.com/products/workflou",
+          "url": "https://www.producthunt.com/products/anvil-9",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -96,19 +105,46 @@
           }
         },
         {
-          "subject": "Product Hunt Launch: Anvil",
-          "body": "Train open models with Claude Code, Codex, or any agent",
+          "subject": "Product Hunt Launch: workflou",
+          "body": "AI wrote your app. Now see how it works.",
           "timestamp": "2026-12-30T08:57:02",
-          "url": "https://www.producthunt.com/products/anvil-9",
+          "url": "https://www.producthunt.com/products/workflou",
           "extras": {
             "data_origin": "Product Hunt"
           }
         },
         {
-          "subject": "Product Hunt Launch: Ask by AllthingsPM",
-          "body": "Ask a product question, see who said it and where",
-          "timestamp": "2026-12-30T04:00:01",
-          "url": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
+          "subject": "Product Hunt Launch: Magic Middle Click",
+          "body": "Middle click for the Apple Magic Mouse",
+          "timestamp": "2026-12-30T08:57:02",
+          "url": "https://www.producthunt.com/products/magic-middle-click",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: YapShelf",
+          "body": "Turn the AI chats you already have into a second brain",
+          "timestamp": "2026-12-30T08:57:02",
+          "url": "https://www.producthunt.com/products/yapshelf",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: AI USB Hub",
+          "body": "Let your AI agent reboot one USB device at a time",
+          "timestamp": "2026-12-30T08:57:02",
+          "url": "https://www.producthunt.com/products/ai-usb-hub",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Ideogram Canvas",
+          "body": "Build reusable AI workflows for image, video and 3D",
+          "timestamp": "2026-12-30T08:57:02",
+          "url": "https://www.producthunt.com/products/ideogram",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -123,19 +159,19 @@
           }
         },
         {
-          "subject": "Product Hunt Launch: Roque",
-          "body": "One workspace and shared memory for all your AI agents",
+          "subject": "Product Hunt Launch: Ask by AllthingsPM",
+          "body": "Ask a product question, see who said it and where",
           "timestamp": "2026-12-30T04:00:01",
-          "url": "https://www.producthunt.com/products/roque",
+          "url": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
           "extras": {
             "data_origin": "Product Hunt"
           }
         },
         {
-          "subject": "Product Hunt Launch: Neuralis",
-          "body": "Self-hosted AI operating system for your team and agents",
-          "timestamp": "2026-12-29T09:03:02",
-          "url": "https://www.producthunt.com/products/neuralis",
+          "subject": "Product Hunt Launch: Roque",
+          "body": "One workspace and shared memory for all your AI agents",
+          "timestamp": "2026-12-30T04:00:01",
+          "url": "https://www.producthunt.com/products/roque",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -150,37 +186,10 @@
           }
         },
         {
-          "subject": "Product Hunt Launch: Claude Cross-Project Messaging",
-          "body": "Let your Claude projects talk to each other",
-          "timestamp": "2026-12-28T21:27:02",
-          "url": "https://www.producthunt.com/products/claude",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: NotClass",
-          "body": "A whiteboard with an AI teacher that won’t think for you",
-          "timestamp": "2026-12-28T21:27:02",
-          "url": "https://www.producthunt.com/products/notclass",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: visiongrep",
-          "body": "grep for images, built for AI agents",
-          "timestamp": "2026-12-28T21:27:02",
-          "url": "https://www.producthunt.com/products/visiongrep",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: World Model for Agentic Commerce",
-          "body": "Stress-test your store checkout with AI agents before launch",
-          "timestamp": "2026-12-28T21:27:02",
-          "url": "https://www.producthunt.com/products/gordon-world-model",
+          "subject": "Product Hunt Launch: Neuralis",
+          "body": "Self-hosted AI operating system for your team and agents",
+          "timestamp": "2026-12-29T09:03:02",
+          "url": "https://www.producthunt.com/products/neuralis",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -195,10 +204,10 @@
           }
         },
         {
-          "subject": "Product Hunt Launch: AI Engineering from Scratch",
-          "body": "From neural nets to production AI in 542 free lessons",
+          "subject": "Product Hunt Launch: AIWriteBook",
+          "body": "Write, edit, format and distribute books in your voice",
           "timestamp": "2026-12-28T21:27:02",
-          "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+          "url": "https://www.producthunt.com/products/aiwritebook",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -213,10 +222,55 @@
           }
         },
         {
-          "subject": "Product Hunt Launch: AIWriteBook",
-          "body": "Write, edit, format and distribute books in your voice",
+          "subject": "Product Hunt Launch: AI Engineering from Scratch",
+          "body": "From neural nets to production AI in 542 free lessons",
           "timestamp": "2026-12-28T21:27:02",
-          "url": "https://www.producthunt.com/products/aiwritebook",
+          "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: World Model for Agentic Commerce",
+          "body": "Stress-test your store checkout with AI agents before launch",
+          "timestamp": "2026-12-28T21:27:02",
+          "url": "https://www.producthunt.com/products/gordon-world-model",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: visiongrep",
+          "body": "grep for images, built for AI agents",
+          "timestamp": "2026-12-28T21:27:02",
+          "url": "https://www.producthunt.com/products/visiongrep",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: NotClass",
+          "body": "A whiteboard with an AI teacher that won’t think for you",
+          "timestamp": "2026-12-28T21:27:02",
+          "url": "https://www.producthunt.com/products/notclass",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Claude Cross-Project Messaging",
+          "body": "Let your Claude projects talk to each other",
+          "timestamp": "2026-12-28T21:27:02",
+          "url": "https://www.producthunt.com/products/claude",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Google Stitch Skills",
+          "body": "Give AI coding agents the power of Google Stitch",
+          "timestamp": "2026-12-26T10:41:01",
+          "url": "https://www.producthunt.com/products/stitch-by-google",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -265,27 +319,9 @@
           "extras": {
             "data_origin": "Product Hunt"
           }
-        },
-        {
-          "subject": "Product Hunt Launch: Google Stitch Skills",
-          "body": "Give AI coding agents the power of Google Stitch",
-          "timestamp": "2026-12-26T10:41:01",
-          "url": "https://www.producthunt.com/products/stitch-by-google",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Pushary for Partners",
-          "body": "Bring users back when your AI agent needs their OK",
-          "timestamp": "2026-12-26T04:00:02",
-          "url": "https://www.producthunt.com/products/pushary",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
         }
       ]
     }
   },
-  "summary": "**Key Developments and Insights:**\n\n* **AI Adoption Accelerates:** The past week has seen an influx of new AI product launches on Product Hunt, including tools for computer automation (NVIDIA Open Computer Agent), AI security (GPT-6.2 Cyber), and AI education (AI Engineering from Scratch).\n* **Integration of AI Systems:** Several new products focus on integrating AI systems, such as Claude Cross-Project Messaging, Roque, and Second Brain for AI 4.2, which enable seamless communication and collaboration between different AI agents.\n* **Increased Focus on AI Agent Management:** Products like Roque, ThinkRail, and AI USB Hub demonstrate a growing need for managing and controlling AI agents, highlighting the complexities of AI system management.\n* **Security and AI:** The emergence of security-focused AI products like GPT-6.2 Cyber and 0security underscores the importance of addressing cybersecurity threats in the AI era.\n* **AI in Creative Industries:** New products like Nuko (motion design tool), Unsloth (creative studio), and Figma for ChatGPT (design and development tool) indicate a growing interest in applying AI to creative industries.\n\n**Trend:**\n\n* **AI Agent Ecosystem Expansion:** The trend of expanding the AI ecosystem through various products and services is accelerating, driven by the need to manage and integrate multiple AI agents. This trend reflects the increasing complexity of AI systems and the need for specialized tools and platforms to harness their potential."
+  "summary": "**Recent Developments in AI:**\n\nHere are 6 key takeaways from the recent product launches and announcements in the AI space:\n\n• **Increased Focus on AI Productivity Tools**: The recent launches, such as Skope, Omi TeamUp, and Roque, suggest a growing interest in developing tools that enhance AI productivity, workflow, and collaboration.\n\n• **Advancements in AI Design and Creativity**: Products like DoTell, Unsloth Creative Studio, and Nuko indicate a focus on AI-driven design and creativity, enabling users to generate images, videos, and 3D models with greater ease.\n\n• **Expansion of AI in Cybersecurity**: The launch of 0security, a open-source AI agent that finds and fixes security holes, highlights the growing importance of AI in cybersecurity and potential applications in vulnerability testing and patch management.\n\n• **Growing Interest in AI Education and Training**: The launch of \"AI Engineering from Scratch,\" a free 542-lesson course on neural nets and production AI, suggests a rise in demand for education and training resources to help developers and professionals upskill in AI.\n\n• **Increased Use of AI in Autonomous Systems**: The launch of Lanes by Polylane and NVIDIA Open Computer Agent (NOCA) indicate growing interest in developing autonomous systems that can continually improve software and automate tasks with AI.\n\n• **Expanded Capabilities in AI Chat and Conversational Interfaces**: The launch of YapShelf, Claude Cross-Project Messaging, and Second Brain for AI 4.2 suggest a focus on enhancing AI chat and conversational interfaces, enabling users to create more personalized and human-like interactions.\n\n**Trend: The Convergence of AI and Productivity**\n\nThe recent product launches highlight a growing trend of convergence between AI and productivity tools, with a focus on enhancing workflow, collaboration, and creativity. As AI becomes more prevalent in various industries, the need for tools that integrate AI with existing workflows and processes is becoming increasingly important."
 }
